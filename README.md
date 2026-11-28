@@ -1,14 +1,8 @@
 # Motion Script
 
-A writing room for Shorts, Reels and TikTok in one agent skill. Your agent finds an angle it can prove, runs a hook room, writes one paragraph a narrator can record in a single take, edits it cold against a scorecard and hands over copy with the exact words that cue each visual.
+## Paste this into your agent
 
-Works with Claude Code, Codex or any agent that reads `SKILL.md`. Drafts, hooks and notes come out in English.
-
-Page with a worked example: https://www.denyshoptsii.dev/skills/short-scripts
-
-## Install with one prompt
-
-Paste this into your agent from the project where you want the skill:
+Open Claude Code, Codex or any agent that reads `SKILL.md` in your project and paste:
 
 ```text
 Install the Motion Script skill from https://github.com/denyshoptsii/motion-script
@@ -24,6 +18,14 @@ Install the Motion Script skill from https://github.com/denyshoptsii/motion-scri
 
 Start a new chat afterwards so the agent picks up the skill.
 
+## What it does
+
+A writing room for Shorts, Reels and TikTok in one agent skill. Your agent finds an angle it can prove, runs a hook room, writes one paragraph a narrator can record in a single take, edits it cold against a scorecard and hands over copy with the exact words that cue each visual.
+
+Works with Claude Code, Codex or any agent that reads `SKILL.md`. Drafts, hooks and notes come out in English.
+
+Page with a worked example: https://www.denyshoptsii.dev/skills/short-scripts
+
 ## Install by hand
 
 ```sh
@@ -32,7 +34,7 @@ mkdir -p .claude/skills
 cp -r motion-script/skills/motion-script .claude/skills/
 ```
 
-For Codex, copy the folder to `.agents/skills/` instead.
+For Codex, copy the folder to `.agents/skills/` instead. Or download the ZIP from the green **Code** button and put the `skills/motion-script` folder in the same place.
 
 ## Try it
 
